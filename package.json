@@ -13,8 +13,10 @@
   },
   "dependencies": {
     "@capacitor/android": "^8.3.4",
+    "@capacitor/app": "8.1.1",
     "@capacitor/cli": "^8.3.4",
     "@capacitor/core": "^8.3.4",
+    "@capawesome/capacitor-app-update": "8.1.1",
     "clsx": "2.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",

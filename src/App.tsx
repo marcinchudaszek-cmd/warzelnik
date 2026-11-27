@@ -4,6 +4,7 @@ import { DiyDogView } from "@/components/DiyDogView";
 import { IngredientsView } from "@/components/IngredientsView";
 import { RecipesView } from "@/components/RecipesView";
 import { ToolsView } from "@/components/ToolsView";
+import UpdatePrompt from "@/components/UpdatePrompt";
 import { SAMPLE_RECIPES } from "@/data/sampleRecipes";
 import { IngredientsProvider } from "@/ingredients";
 import type { BrewSession, Recipe } from "@/types";
@@ -65,6 +66,9 @@ export default function App() {
           ))}
         </div>
       </nav>
+
+      {/* Aktualizacja z Google Play + „Co nowego” */}
+      <UpdatePrompt />
     </div>
     </IngredientsProvider>
   );
